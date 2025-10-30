@@ -1,0 +1,7 @@
+C:\Users\Kab-35-16\source\repos\Purchase\obj\Debug\Purchase.csproj.AssemblyReference.cache
+C:\Users\Kab-35-16\source\repos\Purchase\obj\Debug\Purchase.csproj.CoreCompileInputs.cache
+C:\Users\Kab-35-16\source\repos\Purchase\bin\Debug\Purchase.exe.config
+C:\Users\Kab-35-16\source\repos\Purchase\bin\Debug\Purchase.exe
+C:\Users\Kab-35-16\source\repos\Purchase\bin\Debug\Purchase.pdb
+C:\Users\Kab-35-16\source\repos\Purchase\obj\Debug\Purchase.exe
+C:\Users\Kab-35-16\source\repos\Purchase\obj\Debug\Purchase.pdb
